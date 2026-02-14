@@ -1,0 +1,12 @@
+{
+  "name": "resume-website",
+  "version": "1.0.0",
+  "description": "Muhammad Ahmad Khan Resume Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y live-server --port=8000 --open"
+  },
+  "keywords": ["resume", "html"],
+  "author": "Muhammad Ahmad Khan",
+  "license": "MIT"
+}
